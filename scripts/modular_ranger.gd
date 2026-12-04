@@ -16,10 +16,10 @@ var armor_sprite: Sprite2D
 var head_sprite: Sprite2D
 
 func _ready() -> void:
-	cape_sprite = _make_layer("Cape", -1)
-	body_sprite = _make_layer("Body", 0)
-	armor_sprite = _make_layer("Armor", 1)
-	head_sprite = _make_layer("Headgear", 2)
+	cape_sprite = _make_layer("Cape", 0)
+	body_sprite = _make_layer("Body", 1)
+	armor_sprite = _make_layer("Armor", 2)
+	head_sprite = _make_layer("Headgear", 3)
 	_update_appearance()
 
 func _make_layer(layer_name: String, layer_z: int) -> Sprite2D:
