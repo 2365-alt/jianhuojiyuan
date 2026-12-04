@@ -47,6 +47,7 @@ func _build_dungeon() -> void:
 func _build_ranger() -> void:
 	ranger = ModularRanger.new()
 	ranger.position = _cell_center(player_cell)
+	ranger.z_index = 2
 	add_child(ranger)
 
 func _cell_center(cell: Vector2i) -> Vector2:
